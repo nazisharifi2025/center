@@ -1,3 +1,6 @@
+<?php 
+include "connection.php";
+?>
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -6,7 +9,9 @@
     <title>Document</title>
     <link rel="stylesheet" href="../src/output.css">
 </head>
-<body>
-    
+<body class="h-screen w-full flex justify-center items-center">
+    <form action="">
+        <input type="text">
+    </form>
 </body>
 </html>
